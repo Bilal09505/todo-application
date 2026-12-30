@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Daily Tasks</title>
+  <link rel='stylesheet' href='css/style.css'>
+</head>
+<body>
+  <header><h1>My Daily Tasks</h1></header>
+  <main>
+    <section aria-labelledby="new-task">
+      <h2 id="new-task">Add a task</h2>
+      <form>
+        <label>Task title <input type="text" placeholder="What needs doing?"></label>
+        <label>Due date <input type="date"></label>
+        <label>Priority
+          <select><option>Low</option><option selected>Medium</option><option>High</option></select>
+        </label>
+        <button type="button" class="primary">Add Task</button>
+      </form>
+    </section>
+    <section aria-labelledby="task-list">
+      <h2 id="task-list">Task list</h2>
+      <div class="filters" role="group" aria-label="Filter tasks">
+        <button aria-pressed="true">All</button>
+        <button aria-pressed="false">Active</button>
+        <button aria-pressed="false">Completed</button>
+      </div>
+      <ul>
+        <li>
+          <label><input type="checkbox"> <span>Revise CSS grid</span></label>
+          <strong class="high">High</strong>
+          <time datetime="2026-12-30">30 Dec 2026</time>
+          <div class="actions"><button>Edit</button><button>Delete</button></div>
+        </li>
+        <li>
+          <label><input type="checkbox"> <span>Collect the printouts</span></label>
+          <strong class="medium">Medium</strong>
+          <time datetime="2026-12-30">30 Dec 2026</time>
+          <div class="actions"><button>Edit</button><button>Delete</button></div>
+        </li>
+        <li>
+          <label><input type="checkbox" checked> <span>Back up my notes</span></label>
+          <strong class="low">Low</strong>
+          <time datetime="2026-12-31">31 Dec 2026</time>
+          <div class="actions"><button>Edit</button><button>Delete</button></div>
+        </li>
+        <li>
+          <label><input type="checkbox"> <span>Finish the recipe screen</span></label>
+          <strong class="high">High</strong>
+          <time datetime="2026-12-31">31 Dec 2026</time>
+          <div class="actions"><button>Edit</button><button>Delete</button></div>
+        </li>
+        <li>
+          <label><input type="checkbox"> <span>Return the library book</span></label>
+          <strong class="low">Low</strong>
+          <time datetime="2026-12-31">31 Dec 2026</time>
+          <div class="actions"><button>Edit</button><button>Delete</button></div>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer>My Daily Tasks</footer>
+</body>
+</html>
