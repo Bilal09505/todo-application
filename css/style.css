@@ -26,3 +26,5 @@ time, footer { color: #55695f; font-size: 14px; }
 footer { padding-bottom: 16px; }
 @media (max-width: 720px) { form { grid-template-columns: 1fr 1fr; } li { grid-template-columns: 1fr auto; } }
 @media (max-width: 520px) { header, main, footer { padding-left: 14px; padding-right: 14px; } h1 { font-size: 36px; } section { padding: 16px; } form { grid-template-columns: 1fr; } li { gap: 8px; } .actions { justify-self: end; } }
+
+@media (max-width: 360px) { .filters { flex-wrap: wrap; } li label { overflow-wrap: anywhere; } }
